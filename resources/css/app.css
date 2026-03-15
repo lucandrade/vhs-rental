@@ -1,0 +1,26 @@
+#chat-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    z-index: 1050; /* Stays above Bootstrap modals */
+}
+
+#chat-window {
+    position: fixed;
+    bottom: 90px; /* Sits just above the toggle button */
+    right: 20px;
+    width: 350px;
+    height: 500px;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+}
+
+#chat-history {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
